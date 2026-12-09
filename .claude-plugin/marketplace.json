@@ -42,8 +42,9 @@
       "name": "dash0-agent-plugin",
       "description": "OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces.",
       "source": {
-        "source": "github",
-        "repo": "dash0hq/dash0-agent-plugin"
+        "source": "git-subdir",
+        "url": "https://github.com/dash0hq/dash0-agent-plugin.git",
+        "path": "claude"
       },
       "author": {
         "name": "Dash0",
